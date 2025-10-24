@@ -19,11 +19,10 @@ const Navbar = () => {
                         <a className='hover:font-bold' href='#'>Contact</a>
                     </li>
                 </ul> */}
-                <button className='text-white bg-blue-600 my-5 mx-2 rounded-full flex  justify-between items-center ring-white ring-1'> 
-                    <img className='invert  w-10 p-1' src="/icons/github.svg" alt="github logo" />
-                    <span className='font-bold px-2'>GitHub</span>
-                    
-                </button>
+                <a href="https://github.com/Mustafaaliansari8" target="_blank" rel="noopener noreferrer" className='text-white bg-blue-600 my-5 mx-2 rounded-full flex justify-between items-center ring-white ring-1 hover:bg-blue-700 transition-colors'> 
+                    <img className='invert w-10 p-1' src="/icons/github.svg" alt="github logo" />
+                    <div className='font-bold px-2'>GitHub</div>
+                </a>
             </div>
         </nav>
     )
